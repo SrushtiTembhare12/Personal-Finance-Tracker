@@ -36,7 +36,7 @@ This project demonstrates key SQL concepts such as:
 | goals | User saving goals |
 
 📊 ER Diagram:  
-![ER Diagram](./diagrams/ER_diagram.png)
+![ER Diagram](./diagrams/ER_Diagram.png)
 
 ---
 
